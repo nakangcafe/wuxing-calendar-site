@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>五行日历支持页</title>
+    <style>
+      :root { --bg:#f8f0e5; --card:rgba(255,255,255,.78); --text:#2d2d3f; --muted:#7a7a88; --navy:#2c3e6b; }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Helvetica Neue",sans-serif; color:var(--text); background:linear-gradient(180deg,#fbf6ef 0%, var(--bg) 100%); }
+      .wrap { width:min(820px, calc(100% - 32px)); margin:0 auto; padding:40px 0 56px; }
+      .card { padding:24px; border-radius:24px; background:var(--card); backdrop-filter: blur(18px); box-shadow:0 20px 50px rgba(45,45,63,.10); border:1px solid rgba(255,255,255,.65); }
+      h1 { margin:0 0 8px; font-size:clamp(28px, 4vw, 40px); }
+      h2 { margin:24px 0 10px; font-size:18px; color:var(--navy); }
+      p, li { line-height:1.8; }
+      ul { margin: 10px 0 0 20px; }
+      .muted { color: var(--muted); }
+      a { color: var(--navy); text-decoration:none; }
+      .pill { display:inline-block; margin-top:12px; padding:10px 14px; border-radius:999px; background:rgba(44,62,107,.08); }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <article class="card">
+        <h1>五行日历支持页</h1>
+        <div class="muted">支持邮箱：<a href="mailto:support@example.com">support@example.com</a></div>
+
+        <h2>常见问题</h2>
+        <ul>
+          <li><strong>心情记录会上传到云端吗？</strong> 不会。心情记录保存在本机。</li>
+          <li><strong>需要登录账号吗？</strong> 不需要。当前版本不要求登录。</li>
+          <li><strong>为什么要访问相册？</strong> 用于把你生成的海报或图片保存到系统相册。</li>
+          <li><strong>数据删除后还能恢复吗？</strong> 当前版本不提供云端恢复。</li>
+        </ul>
+
+        <h2>产品说明</h2>
+        <p>五行日历提供每日五行建议、心情日历、心盘分析和运势参考，适合作为日常生活提醒工具。</p>
+
+        <a class="pill" href="privacy.html">查看隐私政策</a>
+      </article>
+    </main>
+  </body>
+</html>
